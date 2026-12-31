@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>perceptronreport</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@0.85.1/build/stlite.css">
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@0.85.1/build/stlite.js";
+mount({
+  requirements: ["pandas", "numpy", "openpyxl", "scipy", "plotly"],
+  entrypoint: "Comparativo_Perceptron_vs_CMM_lista.py",
+  files: { "app.py": { url: "./app.py" } }
+}, document.getElementById("root"));
+</script>
+</body>
+</html>
