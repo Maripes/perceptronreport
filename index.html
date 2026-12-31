@@ -11,7 +11,7 @@
 <script type="module">
 import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@0.85.1/build/stlite.js";
 mount({
-  requirements: ["pandas", "numpy", "openpyxl", "scipy", "plotly"],
+  requirements: ["streamlit" ,"pandas" ,"plotly" ,"xlsxwriter","numpy"],
   entrypoint: "app.py",
   files: { "app.py": { url: "./app.py" } }
 }, document.getElementById("root"));
